@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Private local configuration and runtime data at any depth
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+.streamlit/secrets.toml
+chat_history.json
